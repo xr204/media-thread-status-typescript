@@ -39,3 +39,7 @@ Quick start is above. For a real deployment you'll also need: The details below 
 
 **Media Thread Status Typescript: Realtime**
 - **Media Thread Status Typescript:** Mint **short-lived client tokens server-side** (`POST /v1/realtime/token/issue`); never ship your project key to the browser.
+
+## Further reading
+
+- [Revoke vs Expire Realtime Access (Prefer Revocation When a Session Ends)](docs/revoke-vs-expire-realtime-access-prefer-revocatio-lh9lcg.md)
